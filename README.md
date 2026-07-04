@@ -1,4 +1,4 @@
-# The Dan El Analogy
+# The El Analogy
 
 A conceptual research framework exploring how intelligent systems preserve original intention during transformation processes.
 
