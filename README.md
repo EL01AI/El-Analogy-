@@ -1,23 +1,41 @@
-# The El Analogy
+# Daniel Loye Ongouori
 
-A conceptual research framework exploring how intelligent systems preserve original intention during transformation processes.
+Independent AI researcher exploring intent preservation, cognition and intelligence architectures.
 
-## Core Questions
+My work focuses on a simple question:
 
-- Why do intelligent systems progressively drift from original intention?
+**How can intelligent systems transform complex information without losing the original human intention?**
 
-- Can intelligence preserve coherence while transforming complex ideas?
+## Current Research
 
-- Can deviation be detected before final generation?
+- Intent Preservation Architecture
+- AI Alignment
+- Cognitive Systems
+- Human-in-the-loop verification
+- Local deviation detection
+- Structured task decomposition
 
-## Current Status
+## Core Idea
 
-Conceptual research phase.
+Current AI systems often correct after deviation.
 
-Not implemented yet.
+I am exploring architectures designed to preserve intention before deviation propagates.
 
-## Author
+## Research Repository
 
-Daniel Loye Ongouori
+- Intent Preservation Framework
+- Dan El Analogy
+- Orchestra Architecture
+- Spider Web & Pyramid Models
 
-Independent Researcher
+## Status
+
+Conceptual research phase.  
+Prototype not implemented yet.
+
+## Open to
+
+- Technical feedback
+- Research discussions
+- AI alignment conversations
+- Prototype collaboration
